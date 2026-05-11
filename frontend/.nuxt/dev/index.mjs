@@ -647,7 +647,9 @@ const _inlineRuntimeConfig = {
       }
     }
   },
-  "public": {}
+  "public": {
+    "apiBase": "http://127.0.0.1:8000/api"
+  }
 };
 const envOptions = {
   prefix: "NITRO_",
@@ -2009,23 +2011,6 @@ async function errorHandler(error, event) {
   // H3 will handle fallback
 }
 
-const script = `
-if (!window.__NUXT_DEVTOOLS_TIME_METRIC__) {
-  Object.defineProperty(window, '__NUXT_DEVTOOLS_TIME_METRIC__', {
-    value: {},
-    enumerable: false,
-    configurable: true,
-  })
-}
-window.__NUXT_DEVTOOLS_TIME_METRIC__.appInit = Date.now()
-`;
-
-const _YpCiI4pt_84q_viXRm7BRr6kpa1zXaUYAzU9rwJNMGI = (function(nitro) {
-  nitro.hooks.hook("render:html", (htmlContext) => {
-    htmlContext.head.push(`<script>${script}<\/script>`);
-  });
-});
-
 const rootDir = "C:/terakhir/frontend";
 
 const appHead = {"meta":[{"name":"viewport","content":"width=device-width, initial-scale=1"},{"charset":"utf-8"}],"link":[],"style":[],"script":[],"noscript":[]};
@@ -2129,24 +2114,23 @@ function onConsoleLog(callback) {
 }
 
 const plugins = [
-  _YpCiI4pt_84q_viXRm7BRr6kpa1zXaUYAzU9rwJNMGI,
-_6Nliu0es6tDtW4Y2NXjdrCNSIx0IhTmgt9A7v3Js6A,
+  _6Nliu0es6tDtW4Y2NXjdrCNSIx0IhTmgt9A7v3Js6A,
 _wH6JrtIxmaSoA8lCPWFnE9z4lQeXW6H5z3l5aymEQw
 ];
 
 const assets = {
   "/index.mjs": {
     "type": "text/javascript; charset=utf-8",
-    "etag": "\"1a1bb-C4qMwETDjF+r24x99CFJeKYBSfc\"",
-    "mtime": "2026-04-14T00:58:25.739Z",
-    "size": 106939,
+    "etag": "\"19e2f-hlLc7VinYPLO6vFeYYZsKGB1XLE\"",
+    "mtime": "2026-05-04T03:39:58.850Z",
+    "size": 106031,
     "path": "index.mjs"
   },
   "/index.mjs.map": {
     "type": "application/json",
-    "etag": "\"6b331-L/4JVbgKs8JXm7sXaCpFhP0seA8\"",
-    "mtime": "2026-04-14T00:58:25.745Z",
-    "size": 439089,
+    "etag": "\"6af22-6Kmu9l9XiizhajwgTFYImEmsnBo\"",
+    "mtime": "2026-05-04T03:39:58.850Z",
+    "size": 438050,
     "path": "index.mjs.map"
   }
 };
